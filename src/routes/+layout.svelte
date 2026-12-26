@@ -3,7 +3,7 @@
 	import { onMount } from 'svelte'
 	import { supabase } from '../supabaseClient'
 	import type { AuthSession } from '@supabase/supabase-js'
-	import Navbar from '$lib/components/Navbar.svelte'
+	import Navbar from '#lib/components/Navbar.svelte'
 
 	let { children } = $props();
 	let session = $state<AuthSession | null>(null)
